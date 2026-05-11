@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F48A295-B241-266D-0440-6E2B10174469}|MzansiPayrollTests\\MzansiPayrollTests.csproj|c:\\users\\hp\\source\\repos\\mzansipayrollsystem\\mzansipayrolltests\\mzansipayrolltests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0F48A295-B241-266D-0440-6E2B10174469}|MzansiPayrollTests\\MzansiPayrollTests.csproj|solutionrelative:mzansipayrolltests\\mzansipayrolltests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F48A295-B241-266D-0440-6E2B10174469}|MzansiPayrollTests\\MzansiPayrollTests.csproj|c:\\users\\hp\\source\\repos\\mzansipayrollsystem\\mzansipayrolltests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F48A295-B241-266D-0440-6E2B10174469}|MzansiPayrollTests\\MzansiPayrollTests.csproj|solutionrelative:mzansipayrolltests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F48A295-B241-266D-0440-6E2B10174469}|MzansiPayrollTests\\MzansiPayrollTests.csproj|c:\\users\\hp\\source\\repos\\mzansipayrollsystem\\mzansipayrolltests\\payrollcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F48A295-B241-266D-0440-6E2B10174469}|MzansiPayrollTests\\MzansiPayrollTests.csproj|solutionrelative:mzansipayrolltests\\payrollcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA370B2-CCFA-4F47-935E-F8F21DDB4458}|MzansiPayrollSystem\\MzansiPayrollSystem.csproj|C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\mzansipayrollsystem\\payrollcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA370B2-CCFA-4F47-935E-F8F21DDB4458}|MzansiPayrollSystem\\MzansiPayrollSystem.csproj|solutionrelative:mzansipayrollsystem\\payrollcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA370B2-CCFA-4F47-935E-F8F21DDB4458}|MzansiPayrollSystem\\MzansiPayrollSystem.csproj|C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\mzansipayrollsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1FA370B2-CCFA-4F47-935E-F8F21DDB4458}|MzansiPayrollSystem\\MzansiPayrollSystem.csproj|solutionrelative:mzansipayrollsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA370B2-CCFA-4F47-935E-F8F21DDB4458}|MzansiPayrollSystem\\MzansiPayrollSystem.csproj|c:\\users\\hp\\source\\repos\\mzansipayrollsystem\\mzansipayrollsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA370B2-CCFA-4F47-935E-F8F21DDB4458}|MzansiPayrollSystem\\MzansiPayrollSystem.csproj|solutionrelative:mzansipayrollsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\MzansiPayrollSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "MzansiPayrollSystem\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\MzansiPayrollSystem\\Form1.cs",
+              "RelativeToolTip": "MzansiPayrollSystem\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T15:04:11.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\MzansiPayrollTests\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "MzansiPayrollTests\\MSTestSettings.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\MzansiPayrollTests\\MSTestSettings.cs",
+              "RelativeToolTip": "MzansiPayrollTests\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T15:12:15.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MzansiPayrollTests.csproj",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\MzansiPayrollTests\\MzansiPayrollTests.csproj",
+              "RelativeDocumentMoniker": "MzansiPayrollTests\\MzansiPayrollTests.csproj",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\MzansiPayrollTests\\MzansiPayrollTests.csproj",
+              "RelativeToolTip": "MzansiPayrollTests\\MzansiPayrollTests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-11T15:11:52.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PayrollCalculatorTests.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\MzansiPayrollTests\\PayrollCalculatorTests.cs",
+              "RelativeDocumentMoniker": "MzansiPayrollTests\\PayrollCalculatorTests.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\MzansiPayrollTests\\PayrollCalculatorTests.cs",
+              "RelativeToolTip": "MzansiPayrollTests\\PayrollCalculatorTests.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:48:02.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PayrollCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\MzansiPayrollSystem\\PayrollCalculator.cs",
+              "RelativeDocumentMoniker": "MzansiPayrollSystem\\PayrollCalculator.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\MzansiPayrollSystem\\PayrollCalculator.cs",
+              "RelativeToolTip": "MzansiPayrollSystem\\PayrollCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:44:08.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\MzansiPayrollSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "MzansiPayrollSystem\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\MzansiPayrollSystem\\MzansiPayrollSystem\\Form1.cs [Design]",
+              "RelativeToolTip": "MzansiPayrollSystem\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T13:53:55.335Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
